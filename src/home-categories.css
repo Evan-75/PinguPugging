@@ -28,11 +28,11 @@
   color: var(--text-color);
 }
 
-.category-card h2 svg {
-  width: 22px;
-  height: 22px;
+.category-card h2 img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
   flex: none;
-  color: #426579;
 }
 
 .category-topics { padding: 3px 10px; }
@@ -54,7 +54,6 @@
 }
 
 .category-topic + .category-topic { border-top: 1px solid var(--rule-color); }
-.category-topic span:last-child { color: var(--secondary-ink); flex: none; }
 .category-topic:hover { color: #28536e; background: #eae5df; }
 .category-topic:focus-visible { outline: 2px solid #426579; outline-offset: -2px; }
 

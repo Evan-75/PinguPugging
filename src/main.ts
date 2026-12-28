@@ -36,11 +36,11 @@ function showThemePicker(): void {
         <div class="category-grid">
         ${groupThemes(themes).map(category => `
           <section class="category-card" aria-labelledby="category-${category.id}">
-            <h2 id="category-${category.id}"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${category.iconPath}</svg>${category.label}</h2>
+            <h2 id="category-${category.id}"><img src="${escapeHtml(category.themes[0].image)}" alt="" aria-hidden="true">${category.label}</h2>
             <div class="category-topics">
               ${category.themes.map(theme => `
                 <button class="category-topic" data-theme="${escapeHtml(theme.id)}" type="button">
-                  <span>${escapeHtml(theme.title)}</span><span aria-hidden="true">›</span>
+                  <span>${escapeHtml(theme.title)}</span>
                 </button>`).join('')}
             </div>
           </section>`).join('')}
