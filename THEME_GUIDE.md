@@ -30,6 +30,8 @@ Ved drøfting avsluttes forslaget med valgene brukeren trenger å bekrefte. Ved 
 
 ## Leveranse
 
+Bruk den aktive prosjektroten angitt i `AGENTS.md`. Kjør `node scripts/check-themes.mjs` og bygg etter integrering. Publiser relevante temafiler etter testfasens avtalte rutine i `AGENTS.md`. En ZIP er bare reserve når prosjektroten ikke kan nås.
+
 Arbeid i den delte prosjektroten. Leveransen er først ferdig når temaet er integrert der, prosjektet er bygget og den selvstendige forhåndsvisningen er oppdatert. Kontroller at temaet og bildet er med i forhåndsvisningen. Bruk en separat pakke bare dersom originalprosjektet ikke er tilgjengelig, og opplys tydelig om dette.
 
 1. Opprett `src/themes/<tema-id>/theme.ts` med en standardeksport som følger `Theme` i `src/types.ts`.

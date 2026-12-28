@@ -59,7 +59,9 @@ export const periodicTheme: Theme = {
       ...Object.fromEntries(Object.entries(element).filter(([key, value]) => typeof value === 'string' || typeof value === 'number').map(([key, value]) => [key, String(value)])),
       serie: element.nr === 57 ? 'lanthanide' : element.nr === 89 ? 'actinide' : element.serie
     },
-    fasit: ['symbol', 'name_en', 'name_la', 'gruppe', 'periode', 'block', 'serie'],
+    fasit: ['symbol', 'name_en', 'name_la', 'gruppe', 'periode', 'block', 'serie'].filter(field =>
+      field !== 'gruppe' || element.gruppe != null
+    ),
     facts: elementFacts(element),
     trivia: element.trivia ?? []
   }))

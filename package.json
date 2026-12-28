@@ -8,7 +8,8 @@
     "build": "tsc --noEmit -p tsconfig.app.json && vite build",
     "preview": "vite preview",
     "content:report": "node scripts/periodic-content-report.mjs",
-    "standalone": "node scripts/standalone.mjs"
+    "standalone": "node scripts/standalone.mjs",
+    "themes:check": "node scripts/check-themes.mjs"
   },
   "devDependencies": {
     "typescript": "^5.7.3",

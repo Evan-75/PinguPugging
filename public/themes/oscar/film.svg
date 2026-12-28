@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+<defs>
+<radialGradient id="bg"><stop stop-color="#823843"/><stop offset="1" stop-color="#230f21"/></radialGradient>
+<linearGradient id="gold" x2=".85" y2="1"><stop stop-color="#ba6e23"/><stop offset=".42" stop-color="#fff3b2"/><stop offset=".75" stop-color="#e1a347"/><stop offset="1" stop-color="#98501d"/></linearGradient>
+<circle id="hole" cy="-79" r="32" fill="#43192a" stroke="#ac632c" stroke-width="4"/>
+</defs>
+<path fill="url(#bg)" d="M0 0h600v400H0z"/>
+<path fill="#ffcf76" opacity=".1" d="M0 0h110l240 360zm600 0H490L250 360z"/>
+<path fill="none" stroke="#d79c4b" stroke-width="3" d="M18 18h564v364H18zM26 26h548v348H26z"/>
+<g transform="translate(300 196)">
+<path d="M0 131h165q40 0 55-34" fill="none" stroke="#f5be67" stroke-width="10"/>
+<circle r="137" fill="url(#gold)"/><circle r="124" fill="none" stroke="#98501d" stroke-width="3"/>
+<use href="#hole"/><use href="#hole" transform="rotate(72)"/><use href="#hole" transform="rotate(144)"/><use href="#hole" transform="rotate(216)"/><use href="#hole" transform="rotate(288)"/>
+<path fill="#471829" d="M0-40 10-13 39-12 16 6 24 33 0 17-24 33-16 6-39-12-10-13Z"/>
+</g>
+<path fill="#ffe3a0" d="M107 133l6 28 20 6-20 6-6 28-6-28-20-6 20-6zm378 47 6 28 20 6-20 6-6 28-6-28-20-6 20-6z"/>
+</svg>

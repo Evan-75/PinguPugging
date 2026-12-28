@@ -1,5 +1,11 @@
 # PinguPugging
 
+## Felles prosjekt og publisering
+
+- Autoritativ prosjektrot er `%USERPROFILE%\OneDrive\Documents\ChatGPT\Pingu Pugging` på Windows. Kontroller arbeidsmappen før temaproduksjon. Åpne denne roten og les dens `AGENTS.md` og `THEME_GUIDE.md` hvis tråden startet et annet sted.
+- Integrer godkjente temaer direkte i denne roten. Ikke be brukeren laste ned eller kopiere filer. Hvis roten ikke er tilgjengelig for skriving, oppgi den konkrete blokkeringen.
+- I testfasen har brukeren bedt om automatisk publisering etter endringer. Bygg og kontroller lokalt, oppdater forhåndsvisningen og publiser relevante filer til `Evan-75/PinguPugging` på `main`. Kontroller at GitHub Actions fullfører. Meld fra om feil og faglige forbehold.
+
 ## Felles arbeidsregler
 
 - Bruk norsk bokmål og korte, tydelige forklaringer. Brukeren beskriver ønsker med vanlig språk.
