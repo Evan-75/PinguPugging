@@ -18,6 +18,7 @@ const themeCategories: Record<string, CategoryId> = {
   statsministre: 'historie',
   'norske-forfattere': 'kultur',
   'dystopiske-boker': 'kultur',
+  'greske-bokstaver': 'kultur',
   oscar: 'kultur',
   periodic: 'natur'
 };
