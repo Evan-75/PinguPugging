@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+  <title>Stortinget med norsk flagg i kveldssol</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#24466c"/><stop offset="1" stop-color="#f0afb1"/>
+    </linearGradient>
+    <pattern id="windows" width="36" height="68" patternUnits="userSpaceOnUse">
+      <path fill="#704437" d="M6 60V19a12 12 0 0 1 24 0v41Z"/>
+      <path fill="#ffe6a2" d="M10 57V20a8 8 0 0 1 16 0v37Z"/>
+      <path stroke="#563c3d" stroke-width="3" d="M18 11v47M8 29h20"/>
+    </pattern>
+    <g id="wing">
+      <path fill="#192f48" d="M0 220l48-50h154l42 50Z"/>
+      <path fill="#d99857" d="M0 218h240v185H0z"/>
+      <path fill="url(#windows)" d="M0 264h216v136H0z"/>
+      <path stroke="#ffda8a" stroke-width="9" d="M0 222h230M0 266h230M0 336h230"/>
+      <path fill="#a46044" d="M40 182h80v222H40z"/>
+      <path fill="#233552" d="M30 182l50-54 50 54z"/>
+      <path fill="url(#windows)" d="M44 204h72v195H44z"/>
+    </g>
+  </defs>
+  <rect width="640" height="440" fill="url(#sky)"/>
+  <circle cx="497" cy="133" r="77" fill="#ffdb94"/>
+  <use href="#wing"/><use href="#wing" transform="translate(640) scale(-1 1)"/>
+  <path stroke="#fff2c1" stroke-width="5" d="M320 148V20"/>
+  <g transform="translate(322 26) scale(4)">
+    <path fill="#ba193b" d="M0 0h22v16H0z"/>
+    <path stroke="white" stroke-width="4" d="M8 0v16M0 8h22"/>
+    <path stroke="#122e50" stroke-width="2" d="M8 0v16M0 8h22"/>
+  </g>
+  <path fill="#1c304b" d="M155 177Q320 29 485 177Z"/>
+  <path fill="#f8be6f" d="M163 170Q320 124 477 170V400H163Z"/>
+  <path fill="url(#windows)" d="M180 199h288v132H180z"/>
+  <path fill="#27334a" d="M245 406v-38a21 21 0 0 1 42 0v38zm54 0v-38a21 21 0 0 1 42 0v38zm54 0v-38a21 21 0 0 1 42 0v38z"/>
+  <path fill="none" stroke="#a35c3c" stroke-width="10" d="M154 170Q320 124 486 170M159 192Q320 159 481 192M161 334h318"/>
+  <path fill="#1c304b" d="M0 400h640v40H0z"/>
+  <path fill="#efba85" d="M217 400h206l52 40H165Z"/>
+  <path stroke="#b07254" stroke-width="5" d="M203 411h234M186 425h268"/>
+</svg>
