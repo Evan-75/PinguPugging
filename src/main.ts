@@ -42,7 +42,7 @@ function showThemePicker(): void {
       </section>
       <footer class="home-footer">
         <div><small>Utviklet av Bjørn Evan</small>
-          <a href="mailto:bjornevanpettersson@gmail.com?subject=Tilbakemelding%20og%20%C3%B8nske%20om%20tema">Tilbakemeldinger og ønske om tema</a>
+          <a href="mailto:bjornevanpettersson@gmail.com?subject=Tilbakemelding%20og%20%C3%B8nske%20om%20tema">Tips Pingu om temaer, ris og ros!</a>
         </div>
         <button class="share-button" id="share-button" type="button">Del appen</button>
       </footer>
