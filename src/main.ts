@@ -27,18 +27,21 @@ function showThemePicker(): void {
   document.onclick = null;
   root.innerHTML = `
     <main class="shell home-shell">
-      <header class="home-heading"><h1><img class="home-logo" src="./brand/hovedlogo.png" alt="PinguPugging"></h1></header>
-      <div class="home-toolbar">
-        <small>v${escapeHtml(import.meta.env.VITE_APP_VERSION)} · Utviklet av Bjørn Evan</small>
+      <header class="home-heading">
         <button class="share-button" id="share-button" type="button">Del appen</button>
-      </div>
-      <section class="theme-grid" aria-label="Temaer">
+        <h1><img class="home-logo" src="./brand/hovedlogo.png" alt="PinguPugging"></h1>
+        <small>Utviklet av Bjørn Evan</small>
+      </header>
+      <section class="theme-index" aria-labelledby="theme-index-title">
+        <h2 id="theme-index-title">Temaer</h2>
+        <div class="theme-grid">
         ${themes.map((theme) => `
           <button class="theme-card" data-theme="${escapeHtml(theme.id)}" type="button">
             <span class="theme-art"><img src="${escapeHtml(theme.image)}" alt=""></span>
             <span class="theme-copy"><strong>${escapeHtml(theme.title)}</strong></span>
             <span class="card-arrow" aria-hidden="true">→</span>
           </button>`).join('')}
+        </div>
       </section>
       <dialog class="share-dialog" id="share-dialog" aria-labelledby="share-title">
         <h2 id="share-title">Del PinguPugging</h2>

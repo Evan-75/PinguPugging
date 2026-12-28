@@ -621,3 +621,51 @@ body {
 .share-actions { display: flex; justify-content: center; gap: 8px; margin-top: 14px; }
 .share-dialog p { margin: 8px 0 0; font-size: .85rem; }
 .share-dialog p:empty { display: none; }
+
+/* Forsiden som et rolig temaregister. */
+.home-shell { padding-top: clamp(14px, 3vw, 28px); }
+.home-heading {
+  position: relative;
+  padding: 30px 0 20px;
+  margin: 0;
+  border-bottom: 1px solid var(--rule-color);
+}
+.home-heading .home-logo { width: min(72%, 300px); }
+.home-heading small {
+  margin-top: 5px;
+  color: var(--secondary-ink);
+  font-size: .8rem;
+  letter-spacing: .025em;
+}
+.home-heading .share-button {
+  position: absolute;
+  top: 0;
+  right: 0;
+  border: 0;
+  border-radius: 3px;
+  padding: 6px 0 6px 8px;
+  font-size: .85rem;
+  color: var(--secondary-ink);
+}
+.theme-index { margin-top: 22px; }
+.theme-index h2 {
+  margin: 0 0 6px;
+  font: 600 .8rem/1.4 var(--body-font);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--secondary-ink);
+}
+.home-shell .theme-card {
+  padding: 12px 2px;
+  grid-template-columns: 40px minmax(0, 1fr) 16px;
+  gap: 14px;
+}
+.home-shell .theme-art { width: 40px; height: 36px; }
+.home-shell .theme-copy strong {
+  font: 600 clamp(1.15rem, 4vw, 1.55rem)/1.25 var(--heading-font);
+}
+.home-shell .card-arrow { opacity: .7; }
+@media (min-width: 600px) {
+  .home-heading { padding-top: 12px; }
+  .theme-index { margin-top: 28px; }
+}
