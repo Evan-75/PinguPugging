@@ -1,0 +1,206 @@
+# Flyplasskoder • 28.12.2026
+
+[OurAirports](https://ourairports.com/data/) (public domain), airports.csv og runways.csv. Kode, navn, land, høyde og koordinater etter ident. Lengste åpne bane i registeret, fot × 0,3048, avrundet til ti meter. Avstander er storcirkelavstander mellom referansepunktene, jordradius 6371 km. Ingen ruteforbindelse forutsettes.
+
+Norge og Svalbard med scheduled_service=yes, uten helikopterplasser. Forenklede reisemål og kortnavn, ikke nødvendigvis vertskommuner. Land følger land/territorium i registeret med Svalbard under Norge og Hongkong under Kina. Verdensdel følger registeret. Nivå er redaksjonelt. [Historiske navn ORD og MCO](https://en.wikipedia.org/wiki/IATA_airport_code). Pingu er generert for prosjektet med prosjektets egne referanser.
+
+- [AES](https://ourairports.com/airports/ENAL/) Ålesund Airport · HOV / CHC
+- [ANX](https://ourairports.com/airports/ENAN/) Andøya Airport, Andenes · SKN / CHC
+- [ALF](https://ourairports.com/airports/ENAT/) Alta Airport · LKL / CHC
+- [FDE](https://ourairports.com/airports/ENBL/) Førde Airport, Bringeland · FRO / CHC
+- [BNN](https://ourairports.com/airports/ENBN/) Brønnøysund Airport, Brønnøy · SSJ / CHC
+- [BOO](https://ourairports.com/airports/ENBO/) Bodø Airport · MQN / CHC
+- [BGO](https://ourairports.com/airports/ENBR/) Bergen Airport, Flesland · SRP / CHC
+- [BJF](https://ourairports.com/airports/ENBS/) Båtsfjord Airport · BVG / CHC
+- [BVG](https://ourairports.com/airports/ENBV/) Berlevåg Airport · BJF / CHC
+- [KRS](https://ourairports.com/airports/ENCN/) Kristiansand Airport · SVG / CHC
+- [BDU](https://ourairports.com/airports/ENDU/) Bardufoss Airport · TOS / CHC
+- [EVE](https://ourairports.com/airports/ENEV/) Harstad/Narvik Airport · SKN / CHC
+- [FRO](https://ourairports.com/airports/ENFL/) Florø Airport · FDE / CHC
+- [OSL](https://ourairports.com/airports/ENGM/) Oslo Airport · TRF / CHC
+- [HAU](https://ourairports.com/airports/ENHD/) Haugesund Airport, Karmøy · SRP / CHC
+- [HFT](https://ourairports.com/airports/ENHF/) Hammerfest Airport · HAA / CHC
+- [HAA](https://ourairports.com/airports/ENHK/) Hasvik Airport · HFT / CHC
+- [HVG](https://ourairports.com/airports/ENHV/) Honningsvåg Airport, Valan · MEH / CHC
+- [KSU](https://ourairports.com/airports/ENKB/) Kristiansund Airport, Kvernberget · MOL / CHC
+- [KKN](https://ourairports.com/airports/ENKR/) Kirkenes Airport, Høybuktmoen · VDS / CHC
+- [LKN](https://ourairports.com/airports/ENLK/) Leknes Airport · SVJ / CHC
+- [MEH](https://ourairports.com/airports/ENMH/) Mehamn Airport · BVG / CHC
+- [MOL](https://ourairports.com/airports/ENML/) Molde Airport, Årø · KSU / CHC
+- [MJF](https://ourairports.com/airports/ENMS/) Mosjøen Airport, Kjærstad · SSJ / CHC
+- [LKL](https://ourairports.com/airports/ENNA/) Lakselv Airport, Banak · ALF / CHC
+- [OSY](https://ourairports.com/airports/ENNM/) Namsos Airport · RVK / CHC
+- [OLA](https://ourairports.com/airports/ENOL/) Ørland Airport · TRD / CHC
+- [HOV](https://ourairports.com/airports/ENOV/) Ørsta-Volda Airport, Hovden · SDN / CHC
+- [MQN](https://ourairports.com/airports/ENRA/) Mo i Rana Airport, Røssvoll · MJF / CHC
+- [RVK](https://ourairports.com/airports/ENRM/) Rørvik Airport, Ryum · OSY / CHC
+- [RRS](https://ourairports.com/airports/ENRO/) Røros Airport · TRD / CHC
+- [RET](https://ourairports.com/airports/ENRS/) Røst Airport · LKN / CHC
+- [LYR](https://ourairports.com/airports/ENSB/) Svalbard Airport, Longyear · HVG / CHC
+- [SDN](https://ourairports.com/airports/ENSD/) Sandane Airport, Anda · HOV / CHC
+- [SOG](https://ourairports.com/airports/ENSG/) Sogndal Airport, Haukåsen · FDE / CHC
+- [SVJ](https://ourairports.com/airports/ENSH/) Svolvær Airport, Helle · SKN / CHC
+- [SKN](https://ourairports.com/airports/ENSK/) Stokmarknes Airport, Skagen · SVJ / CHC
+- [SRP](https://ourairports.com/airports/ENSO/) Stord Airport, Sørstokken · HAU / CHC
+- [SOJ](https://ourairports.com/airports/ENSR/) Sørkjosen Airport · TOS / CHC
+- [VAW](https://ourairports.com/airports/ENSS/) Vardø Airport, Svartnes · VDS / CHC
+- [SSJ](https://ourairports.com/airports/ENST/) Sandnessjøen Airport, Stokka · MJF / CHC
+- [TOS](https://ourairports.com/airports/ENTC/) Tromsø Airport · BDU / CHC
+- [TRF](https://ourairports.com/airports/ENTO/) Sandefjord Airport, Torp · OSL / CHC
+- [TRD](https://ourairports.com/airports/ENVA/) Trondheim Airport, Værnes · OLA / CHC
+- [VDS](https://ourairports.com/airports/ENVD/) Vadsø Airport · KKN / CHC
+- [SVG](https://ourairports.com/airports/ENZV/) Stavanger Airport, Sola · HAU / CHC
+- [CPH](https://ourairports.com/airports/EKCH/) Copenhagen Kastrup Airport · MMX / CHC
+- [BLL](https://ourairports.com/airports/EKBI/) Billund Airport · AAL / CHC
+- [AAL](https://ourairports.com/airports/EKYT/) Aalborg Airport · BLL / CHC
+- [ARN](https://ourairports.com/airports/ESSA/) Stockholm-Arlanda Airport · OSL / CHC
+- [GOT](https://ourairports.com/airports/ESGG/) Göteborg Landvetter Airport · AAL / CHC
+- [MMX](https://ourairports.com/airports/ESMS/) Malmö Sturup Airport · CPH / CHC
+- [HEL](https://ourairports.com/airports/EFHK/) Helsinki Vantaa Airport · TLL / CHC
+- [RVN](https://ourairports.com/airports/EFRO/) Rovaniemi Airport · KKN / CHC
+- [KEF](https://ourairports.com/airports/BIKF/) Keflavik International Airport · FAE / CHC
+- [FAE](https://ourairports.com/airports/EKVG/) Vágar Airport · FRO / CHC
+- [LHR](https://ourairports.com/airports/EGLL/) London Heathrow Airport · LCY / CHC
+- [LGW](https://ourairports.com/airports/EGKK/) London Gatwick Airport · LHR / CHC
+- [STN](https://ourairports.com/airports/EGSS/) London Stansted Airport · LTN / CHC
+- [LTN](https://ourairports.com/airports/EGGW/) London Luton Airport · STN / CHC
+- [LCY](https://ourairports.com/airports/EGLC/) London City Airport · LHR / CHC
+- [MAN](https://ourairports.com/airports/EGCC/) Manchester Airport · LPL / CHC
+- [EDI](https://ourairports.com/airports/EGPH/) Edinburgh Airport · GLA / CHC
+- [GLA](https://ourairports.com/airports/EGPF/) Glasgow Airport · EDI / CHC
+- [LPL](https://ourairports.com/airports/EGGP/) Liverpool John Lennon Airport · MAN / CHC
+- [DUB](https://ourairports.com/airports/EIDW/) Dublin Airport · LPL / CHC
+- [AMS](https://ourairports.com/airports/EHAM/) Amsterdam Airport Schiphol · BRU / CHC
+- [BRU](https://ourairports.com/airports/EBBR/) Brussels Airport · CRL / CHC
+- [CRL](https://ourairports.com/airports/EBCI/) Brussels South Charleroi Airport · BRU / CHC
+- [CDG](https://ourairports.com/airports/LFPG/) Charles de Gaulle International Airport · ORY / CHC
+- [ORY](https://ourairports.com/airports/LFPO/) Paris-Orly Airport · CDG / CHC
+- [NCE](https://ourairports.com/airports/LFMN/) Nice-Côte d'Azur Airport · MRS / CHC
+- [LYS](https://ourairports.com/airports/LFLL/) Lyon Saint-Exupéry Airport · GVA / CHC
+- [MRS](https://ourairports.com/airports/LFML/) Marseille Provence Airport · NCE / CHC
+- [FRA](https://ourairports.com/airports/EDDF/) Frankfurt Main Airport · CGN / CHC
+- [MUC](https://ourairports.com/airports/EDDM/) Munich Airport · ZRH / CHC
+- [BER](https://ourairports.com/airports/EDDB/) Berlin Brandenburg Airport · PRG / CHC
+- [HAM](https://ourairports.com/airports/EDDH/) Hamburg Helmut Schmidt Airport · BLL / CHC
+- [DUS](https://ourairports.com/airports/EDDL/) Düsseldorf Airport · CGN / CHC
+- [CGN](https://ourairports.com/airports/EDDK/) Cologne Bonn Airport · DUS / CHC
+- [ZRH](https://ourairports.com/airports/LSZH/) Zürich Airport · MXP / CHC
+- [GVA](https://ourairports.com/airports/LSGG/) Geneva International Airport · LYS / CHC
+- [VIE](https://ourairports.com/airports/LOWW/) Vienna International Airport · BUD / CHC
+- [PRG](https://ourairports.com/airports/LKPR/) Václav Havel Airport Prague · BER / CHC
+- [WAW](https://ourairports.com/airports/EPWA/) Warsaw Chopin Airport · KRK / CHC
+- [KRK](https://ourairports.com/airports/EPKK/) Kraków John Paul II International Airport · WAW / CHC
+- [GDN](https://ourairports.com/airports/EPGD/) Gdańsk Lech Wałęsa Airport · WAW / CHC
+- [RIX](https://ourairports.com/airports/EVRA/) Riga International Airport · VNO / CHC
+- [TLL](https://ourairports.com/airports/EETN/) Lennart Meri Tallinn Airport · HEL / CHC
+- [VNO](https://ourairports.com/airports/EYVI/) Vilnius International Airport · RIX / CHC
+- [BUD](https://ourairports.com/airports/LHBP/) Budapest Liszt Ferenc International Airport · VIE / CHC
+- [OTP](https://ourairports.com/airports/LROP/) Bucharest Henri Coandă International Airport · SOF / CHC
+- [SOF](https://ourairports.com/airports/LBSF/) Sofia Airport · OTP / CHC
+- [BEG](https://ourairports.com/airports/LYBE/) Belgrade Nikola Tesla Airport · DBV / CHC
+- [ZAG](https://ourairports.com/airports/LDZA/) Zagreb Franjo Tuđman International Airport · SPU / CHC
+- [SPU](https://ourairports.com/airports/LDSP/) Split Saint Jerome Airport · DBV / CHC
+- [DBV](https://ourairports.com/airports/LDDU/) Dubrovnik Ruđer Bošković Airport · SPU / CHC
+- [ATH](https://ourairports.com/airports/LGAV/) Athens Eleftherios Venizelos International Airport · CHQ / AKL
+- [HER](https://ourairports.com/airports/LGIR/) Heraklion International Nikos Kazantzakis Airport · CHQ / AKL
+- [CHQ](https://ourairports.com/airports/LGSA/) Chania International Airport · HER / AKL
+- [RHO](https://ourairports.com/airports/LGRP/) Rhodes International Airport ""Diagoras"" · AYT / AKL
+- [LCA](https://ourairports.com/airports/LCLK/) Larnaca International Airport · AYT / AKL
+- [IST](https://ourairports.com/airports/LTFM/) İstanbul Airport · SAW / AKL
+- [SAW](https://ourairports.com/airports/LTFJ/) Istanbul Sabiha Gökçen International Airport · IST / AKL
+- [AYT](https://ourairports.com/airports/LTAI/) Antalya International Airport · RHO / AKL
+- [FCO](https://ourairports.com/airports/LIRF/) Rome–Fiumicino Leonardo da Vinci International Airport · CIA / AKL
+- [CIA](https://ourairports.com/airports/LIRA/) Ciampino–G. B. Pastine International Airport · FCO / AKL
+- [MXP](https://ourairports.com/airports/LIMC/) Milan Malpensa International Airport · LIN / CHC
+- [LIN](https://ourairports.com/airports/LIML/) Milano Linate Airport · BGY / CHC
+- [BGY](https://ourairports.com/airports/LIME/) Il Caravaggio International Airport · LIN / CHC
+- [VCE](https://ourairports.com/airports/LIPZ/) Venice Marco Polo Airport · BLQ / CHC
+- [NAP](https://ourairports.com/airports/LIRN/) Naples International Airport · CIA / AKL
+- [BLQ](https://ourairports.com/airports/LIPE/) Bologna Guglielmo Marconi Airport · VCE / CHC
+- [CTA](https://ourairports.com/airports/LICC/) Catania-Fontanarossa Airport · NAP / AKL
+- [MAD](https://ourairports.com/airports/LEMD/) Adolfo Suárez Madrid–Barajas Airport · VLC / AKL
+- [BCN](https://ourairports.com/airports/LEBL/) Josep Tarradellas Barcelona-El Prat Airport · PMI / AKL
+- [AGP](https://ourairports.com/airports/LEMG/) Málaga-Costa del Sol Airport · FAO / AKL
+- [ALC](https://ourairports.com/airports/LEAL/) Alicante-Elche Miguel Hernández Airport · VLC / AKL
+- [PMI](https://ourairports.com/airports/LEPA/) Palma de Mallorca Airport · IBZ / AKL
+- [IBZ](https://ourairports.com/airports/LEIB/) Ibiza Airport · PMI / AKL
+- [VLC](https://ourairports.com/airports/LEVC/) Valencia Airport · ALC / AKL
+- [LPA](https://ourairports.com/airports/GCLP/) Gran Canaria Airport · TFN / BNE
+- [TFS](https://ourairports.com/airports/GCTS/) Tenerife Sur Airport · TFN / BNE
+- [TFN](https://ourairports.com/airports/GCXO/) Tenerife Norte-Ciudad de La Laguna Airport · TFS / BNE
+- [ACE](https://ourairports.com/airports/GCRR/) César Manrique-Lanzarote Airport · LPA / AKL
+- [LIS](https://ourairports.com/airports/LPPT/) Lisbon Humberto Delgado Airport · FAO / AKL
+- [OPO](https://ourairports.com/airports/LPPR/) Francisco de Sá Carneiro Airport · LIS / CHC
+- [FAO](https://ourairports.com/airports/LPFR/) Faro - Gago Coutinho International Airport · LIS / AKL
+- [FNC](https://ourairports.com/airports/LPMA/) Cristiano Ronaldo International Airport · TFN / SYD
+- [JFK](https://ourairports.com/airports/KJFK/) John F. Kennedy International Airport · LGA / PER
+- [LGA](https://ourairports.com/airports/KLGA/) LaGuardia Airport · JFK / PER
+- [EWR](https://ourairports.com/airports/KEWR/) Newark Liberty International Airport · LGA / PER
+- [BOS](https://ourairports.com/airports/KBOS/) Boston Logan International Airport · LGA / PER
+- [IAD](https://ourairports.com/airports/KIAD/) Washington Dulles International Airport · DCA / PER
+- [DCA](https://ourairports.com/airports/KDCA/) Ronald Reagan Washington National Airport · IAD / PER
+- [ORD](https://ourairports.com/airports/KORD/) Chicago O'Hare International Airport · MDW / PER
+- [MDW](https://ourairports.com/airports/KMDW/) Chicago Midway International Airport · ORD / PER
+- [ATL](https://ourairports.com/airports/KATL/) Hartsfield Jackson Atlanta International Airport · MCO / PER
+- [MIA](https://ourairports.com/airports/KMIA/) Miami International Airport · MCO / PER
+- [MCO](https://ourairports.com/airports/KMCO/) Orlando International Airport · MIA / PER
+- [DFW](https://ourairports.com/airports/KDFW/) Dallas Fort Worth International Airport · IAH / PER
+- [IAH](https://ourairports.com/airports/KIAH/) George Bush Intercontinental Airport · DFW / PER
+- [DEN](https://ourairports.com/airports/KDEN/) Denver International Airport · LAS / PER
+- [LAS](https://ourairports.com/airports/KLAS/) Harry Reid International Airport · LAX / JNB
+- [LAX](https://ourairports.com/airports/KLAX/) Los Angeles International Airport · LAS / JNB
+- [SFO](https://ourairports.com/airports/KSFO/) San Francisco International Airport · LAX / JNB
+- [SEA](https://ourairports.com/airports/KSEA/) Seattle–Tacoma International Airport · YVR / JNB
+- [HNL](https://ourairports.com/airports/PHNL/) Daniel K. Inouye International Airport · SFO / JNB
+- [YYZ](https://ourairports.com/airports/CYYZ/) Toronto Pearson International Airport · YUL / PER
+- [YVR](https://ourairports.com/airports/CYVR/) Vancouver International Airport · SEA / CPT
+- [YUL](https://ourairports.com/airports/CYUL/) Montreal / Pierre Elliott Trudeau International Airport · BOS / PER
+- [MEX](https://ourairports.com/airports/MMMX/) Mexico City Benito Juárez International Airport · IAH / CGK
+- [CUN](https://ourairports.com/airports/MMUN/) Cancún International Airport · MIA / CGK
+- [PTY](https://ourairports.com/airports/MPTO/) Tocumen International Airport · BOG / CGK
+- [BOG](https://ourairports.com/airports/SKBO/) El Dorado International Airport · PTY / CGK
+- [LIM](https://ourairports.com/airports/SPIM/) Jorge Chávez International Airport · BOG / BKK
+- [SCL](https://ourairports.com/airports/SCEL/) Comodoro Arturo Merino Benítez International Airport · EZE / PKX
+- [EZE](https://ourairports.com/airports/SAEZ/) Ezeiza International Airport - Ministro Pistarini · SCL / PVG
+- [GRU](https://ourairports.com/airports/SBGR/) São Paulo/Guarulhos–Governor André Franco Montoro International Airport · GIG / KIX
+- [GIG](https://ourairports.com/airports/SBGL/) Rio de Janeiro Galeão – Tom Jobim International Airport · GRU / KIX
+- [CAI](https://ourairports.com/airports/HECA/) Cairo International Airport · HRG / AKL
+- [HRG](https://ourairports.com/airports/HEGN/) Hurghada International Airport · CAI / AKL
+- [CMN](https://ourairports.com/airports/GMMN/) Mohammed V International Airport · RAK / AKL
+- [RAK](https://ourairports.com/airports/GMMX/) Marrakesh Menara Airport · CMN / AKL
+- [ADD](https://ourairports.com/airports/HAAB/) Addis Ababa Bole International Airport · NBO / HNL
+- [NBO](https://ourairports.com/airports/HKJK/) Jomo Kenyatta International Airport · ADD / HNL
+- [JNB](https://ourairports.com/airports/FAOR/) O.R. Tambo International Airport · CPT / HNL
+- [CPT](https://ourairports.com/airports/FACT/) Cape Town International Airport · JNB / HNL
+- [LOS](https://ourairports.com/airports/DNMM/) Murtala Muhammed International Airport · RAK / AKL
+- [DXB](https://ourairports.com/airports/OMDB/) Dubai International Airport · AUH / LIM
+- [AUH](https://ourairports.com/airports/OMAA/) Zayed International Airport · DXB / LIM
+- [DOH](https://ourairports.com/airports/OTHH/) Hamad International Airport · AUH / AKL
+- [RUH](https://ourairports.com/airports/OERK/) King Khalid International Airport · DOH / AKL
+- [DEL](https://ourairports.com/airports/VIDP/) Indira Gandhi International Airport · BOM / SCL
+- [BOM](https://ourairports.com/airports/VABB/) Chhatrapati Shivaji Maharaj International Airport · DEL / LIM
+- [BKK](https://ourairports.com/airports/VTBS/) Suvarnabhumi Airport · DMK / LIM
+- [DMK](https://ourairports.com/airports/VTBD/) Don Mueang International Airport · BKK / LIM
+- [HKT](https://ourairports.com/airports/VTSP/) Phuket International Airport · BKK / LIM
+- [SIN](https://ourairports.com/airports/WSSS/) Singapore Changi Airport · KUL / BOG
+- [KUL](https://ourairports.com/airports/WMKK/) Kuala Lumpur International Airport · SIN / BOG
+- [CGK](https://ourairports.com/airports/WIII/) Soekarno-Hatta International Airport · SIN / BOG
+- [DPS](https://ourairports.com/airports/WADD/) Denpasar I Gusti Ngurah Rai International Airport · CGK / BOG
+- [MNL](https://ourairports.com/airports/RPLL/) Ninoy Aquino International Airport · HKG / GRU
+- [SGN](https://ourairports.com/airports/VVTS/) Tan Son Nhat International Airport · BKK / LIM
+- [HAN](https://ourairports.com/airports/VVNB/) Noi Bai International Airport · HKG / LIM
+- [HKG](https://ourairports.com/airports/VHHH/) Hong Kong International Airport · TPE / SCL
+- [PEK](https://ourairports.com/airports/ZBAA/) Beijing Capital International Airport · PKX / EZE
+- [PKX](https://ourairports.com/airports/ZBAD/) Beijing Daxing International Airport · PEK / EZE
+- [PVG](https://ourairports.com/airports/ZSPD/) Shanghai Pudong International Airport · TPE / EZE
+- [TPE](https://ourairports.com/airports/RCTP/) Taiwan Taoyuan International Airport · PVG / EZE
+- [ICN](https://ourairports.com/airports/RKSI/) Incheon International Airport · PVG / EZE
+- [NRT](https://ourairports.com/airports/RJAA/) Narita International Airport · HND / GIG
+- [HND](https://ourairports.com/airports/RJTT/) Tokyo Haneda International Airport · NRT / GIG
+- [KIX](https://ourairports.com/airports/RJBB/) Kansai International Airport · HND / GRU
+- [SYD](https://ourairports.com/airports/YSSY/) Sydney Kingsford Smith International Airport · MEL / FNC
+- [MEL](https://ourairports.com/airports/YMML/) Melbourne Airport · SYD / FNC
+- [BNE](https://ourairports.com/airports/YBBN/) Brisbane International Airport · SYD / TFS
+- [PER](https://ourairports.com/airports/YPPH/) Perth International Airport · DPS / JFK
+- [AKL](https://ourairports.com/airports/NZAA/) Auckland International Airport · CHC / AGP
+- [CHC](https://ourairports.com/airports/NZCH/) Christchurch International Airport · AKL / OPO
