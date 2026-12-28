@@ -19,6 +19,7 @@ const themeCategories: Record<string, CategoryId> = {
   'norske-forfattere': 'kultur',
   'dystopiske-boker': 'kultur',
   'greske-bokstaver': 'kultur',
+  andeby: 'kultur',
   oscar: 'kultur',
   periodic: 'natur'
 };
