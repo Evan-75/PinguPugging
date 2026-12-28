@@ -5,7 +5,7 @@ Kontroll 28.12.2026. Nummeret svarer til kort-ID oscar-N og utdeling nummer N.
 - [Vinnere og originaltitler](https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture) er sammenholdt med [norske visningstitler og regi](https://no.wikipedia.org/wiki/Oscar_for_beste_film). Bruker vanlig kinotittel der norsk særnavn mangler. Kun kreditert hovedregi. Filmår kan være festivalpremiere.
 - [Priser og nominasjoner](https://en.wikipedia.org/wiki/List_of_Academy_Award-winning_films) gjelder konkurransepriser. Ærespriser er utelatt, og flere skuespillernominasjoner i samme kategori teller hver for seg. Se særlig [Harold Russell](https://www.oscars.org/oscars/ceremonies/1947).
 - [April](https://www.oscars.org/oscars/ceremonies/1930) og [november](https://www.oscars.org/oscars/ceremonies/1931) skiller de to utdelingene i 1930. Ingen utdeling i 1933. Siste kontrollpunkt er [2026](https://www.oscars.org/oscars/ceremonies/2026).
-- Én redaksjonelt valgt hovedsjanger per film. Film.svg er en egen vektorillustrasjon laget for temaet.
+- Én redaksjonelt valgt hovedsjanger per film. Temabildet viser Pingu med en filmklapper. Originalen ligger i design/pingu/oscar-v1.png.
 - Filmartiklene er referanser for videre kontroll av handling, roller og historier. Siste kolonne viser hvilke artikler som ble hentet til navnesjekk. Ikke alle detaljer i historiene er kontrollert.
 
 | Nr. | Utdeling | Film | Hentet |
@@ -108,3 +108,4 @@ Kontroll 28.12.2026. Nummeret svarer til kort-ID oscar-N og utdeling nummer N.
 | 96 | 2024 | [Oppenheimer](https://en.wikipedia.org/wiki/Oppenheimer_(film)) | – |
 | 97 | 2025 | [Anora](https://en.wikipedia.org/wiki/Anora) | – |
 | 98 | 2026 | [One Battle After Another](https://en.wikipedia.org/wiki/One_Battle_After_Another) | – |
+

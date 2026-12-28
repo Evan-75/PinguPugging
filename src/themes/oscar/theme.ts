@@ -12,7 +12,7 @@ const theme: Theme = {
   emoji: '🏆',
   title: 'Oscar for beste film',
   description: 'Hvilken film vant hovedprisen? Øv på utdelingene fra 1929 til 2026, eller kjenn igjen filmene på handlingen.',
-  image: './themes/oscar/film.svg',
+  image: './themes/oscar/pingu.png',
   defaultModeId: 'aar-film',
   modes: [
     { id: 'aar-film', label: 'Utdelingsår → film', promptFields: ['utdeling'], answerFields: ['film'], order: 'random' },
@@ -34,4 +34,5 @@ const theme: Theme = {
 };
 
 export default theme;
+
 
