@@ -7,6 +7,7 @@ const theme: Theme = {
   description: 'Hvilke byer ligger langs elva? Følg 100 elver nedstrøms. Øv på et utvalg byer, land og utløp.',
   emoji: '🏞️',
   image: './themes/elver/pingu.png',
+  illustration: { kind: 'card-map' },
   defaultModeId: 'elv-byer',
   modes: [
     { id: 'elv-byer', label: 'Elv → utvalgte byer', promptFields: ['elv'], answerFields: ['byer'], order: 'random' },

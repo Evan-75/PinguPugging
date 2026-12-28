@@ -226,6 +226,10 @@ function quizTextSize(card: ThemeCard | undefined, mode: QuizMode): string {
 }
 
 function renderIllustration(theme: Theme, card: ThemeCard | undefined, revealed: boolean, mode: QuizMode): string {
+  if (theme.illustration?.kind === 'card-map') {
+    const map = card?.values.kart;
+    return `<div class="answer-illustration card-map-illustration"><div class="card-map-space">${map ? `<img src="${escapeHtml(map)}" alt="Elvekart" style="visibility: ${revealed ? 'visible' : 'hidden'}" aria-hidden="${!revealed}">` : ''}</div></div>`;
+  }
   return theme.illustration?.kind === 'periodic-table'
     ? `<div class="answer-illustration ptable-grid" aria-label="Periodetabell">${renderPeriodicTable(card, revealed, mode, theme.illustration.hidePositionForAnswerFields)}</div>`
     : `<div class="answer-illustration"><img src="${escapeHtml(revealed && card?.values.kart ? card.values.kart : theme.image)}" alt="Illustrasjon for ${escapeHtml(theme.title)}"></div>`;
