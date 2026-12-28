@@ -1,6 +1,7 @@
 export type QuizMode = {
   id: string;
   label: string;
+  requiresField?: string;
   promptFields: string[];
   answerFields: string[];
   order: 'random' | 'ascending';

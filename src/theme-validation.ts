@@ -11,6 +11,7 @@ export function validateTheme(theme: Theme): string[] {
     if (ids.has(card.id)) issues.push(`Kort-ID ${card.id} brukes flere ganger.`);
     ids.add(card.id);
     for (const mode of theme.modes) {
+      if (mode.requiresField && !card.values[mode.requiresField]) continue;
       for (const field of [...mode.promptFields, ...mode.answerFields]) {
         if (!card.values[field]) issues.push(`Kort ${card.id} mangler feltet ${field} i ${mode.label}.`);
       }

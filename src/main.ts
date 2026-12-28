@@ -88,12 +88,13 @@ function startQuiz(theme: Theme): void {
   const selectedFilters = new Map<string, Set<string>>();
   const session = new QuizSession();
   const restart = () => {
+    applyFilters();
     session.reset(pool, mode.order, ratingsEnabled);
     drawNext();
   };
 
   const applyFilters = () => {
-    pool = theme.cards.filter((card) => [...selectedFilters.entries()].every(([field, values]) =>
+    pool = theme.cards.filter((card) => (!mode.requiresField || card.values[mode.requiresField]) && [...selectedFilters.entries()].every(([field, values]) =>
       values.size === 0 || values.has(card.values[field] ?? '')
     ));
   };
