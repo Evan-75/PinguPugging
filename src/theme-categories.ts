@@ -14,6 +14,7 @@ type CategoryId = typeof categories[number]['id'];
 const themeCategories: Record<string, CategoryId> = {
   elver: 'geografi',
   'karibiske-oyer': 'geografi',
+  krigsslag: 'historie',
   arkier: 'historie',
   presidenter: 'historie',
   statsministre: 'historie',

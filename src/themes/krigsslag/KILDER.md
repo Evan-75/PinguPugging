@@ -1,0 +1,55 @@
+# Slag i andre verdenskrig
+
+Kontroll 28.12.2026. Engelske Wikipedia-artikler per kort for tid, sted, utfall og bakgrunn. Datoene følger artiklenes avgrensninger. Enkeltdetaljer i anekdotene er ikke separat bekreftet. Filter etter startår og dominerende kampform, inkludert luftangrep mot flåter under sjøslag. Pingu er KI-generert for prosjektet fra egne karakterreferanser.
+
+- [Westerplatte](https://en.wikipedia.org/wiki/Battle_of_Westerplatte) – 1–7 September 1939
+- [Slaget i Drøbaksundet](https://en.wikipedia.org/wiki/Battle_of_Drøbak_Sound) – 9 April 1940
+- [Slaget om Narvik](https://en.wikipedia.org/wiki/Battle_of_Narvik) – 9 April 1940 – 8 June 1940
+- [Slaget om Frankrike](https://en.wikipedia.org/wiki/Battle_of_France) – 10 May – 25 June 1940
+- [Slaget ved Dunkerque](https://en.wikipedia.org/wiki/Battle_of_Dunkirk) – 26 May – 4 June 1940
+- [Slaget om Storbritannia](https://en.wikipedia.org/wiki/Battle_of_Britain) – 10 July – 31 October 1940
+- [Slaget om Kreta](https://en.wikipedia.org/wiki/Battle_of_Crete) – 20 May – 1 June 1941
+- [Beleiringen av Tobruk](https://en.wikipedia.org/wiki/Siege_of_Tobruk) – 10 April – 27 November 1941
+- [Slaget ved Gazala](https://en.wikipedia.org/wiki/Battle_of_Gazala) – 26 May – 21 June 1942
+- [Det andre slaget ved El Alamein](https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein) – 23 October – 4 November 1942
+- [Slaget ved Kasserinepasset](https://en.wikipedia.org/wiki/Battle_of_Kasserine_Pass) – February 19–24, 1943
+- [Invasjonen av Sicilia](https://en.wikipedia.org/wiki/Allied_invasion_of_Sicily) – 9 July – 17 August 1943
+- [Slaget om Monte Cassino](https://en.wikipedia.org/wiki/Battle_of_Monte_Cassino) – 17 January – 18 May 1944
+- [Slaget ved Anzio](https://en.wikipedia.org/wiki/Battle_of_Anzio) – 22 January – 4 June 1944
+- [D-dagen i Normandie](https://en.wikipedia.org/wiki/Normandy_landings) – 6 June 1944
+- [Operasjon Market Garden](https://en.wikipedia.org/wiki/Operation_Market_Garden) – 17–25 September 1944
+- [Ardenneroffensiven](https://en.wikipedia.org/wiki/Battle_of_the_Bulge) – 16 December 1944 – 28 January 1945
+- [Slaget ved Remagen](https://en.wikipedia.org/wiki/Battle_of_Remagen) – 7–25 March 1945
+- [Slaget om Moskva](https://en.wikipedia.org/wiki/Battle_of_Moscow) – 2 October 1941 – 7 January 1942
+- [Beleiringen av Leningrad](https://en.wikipedia.org/wiki/Siege_of_Leningrad) – 8 September 1941 – 27 January 1944
+- [Slaget om Stalingrad](https://en.wikipedia.org/wiki/Battle_of_Stalingrad) – 17 July 1942 – 2 February 1943
+- [Slaget ved Kursk](https://en.wikipedia.org/wiki/Battle_of_Kursk) – 5 July – 23 August 1943
+- [Operasjon Bagration](https://en.wikipedia.org/wiki/Operation_Bagration) – 22 June – 19 August 1944
+- [Slaget om Berlin](https://en.wikipedia.org/wiki/Battle_of_Berlin) – 16 April – 2 May 1945
+- [Beleiringen av Sevastopol](https://en.wikipedia.org/wiki/Siege_of_Sevastopol_%281941–1942%29) – 30 October 1941 – 4 July 1942
+- [Warszawaoppstanden](https://en.wikipedia.org/wiki/Warsaw_Uprising) – 1 August – 2 October 1944
+- [Slaget ved Río de la Plata](https://en.wikipedia.org/wiki/Battle_of_the_River_Plate) – 13–17 December 1939
+- [Slaget i Danmarkstredet](https://en.wikipedia.org/wiki/Battle_of_the_Denmark_Strait) – 24 May 1941
+- [Slaget ved Nordkapp](https://en.wikipedia.org/wiki/Battle_of_the_North_Cape) – 26 December 1943
+- [Slaget ved Kapp Matapan](https://en.wikipedia.org/wiki/Battle_of_Cape_Matapan) – 27–29 March 1941
+- [Angrepet på Pearl Harbor](https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor) – 7 December 1941
+- [Slaget om Hongkong](https://en.wikipedia.org/wiki/Battle_of_Hong_Kong) – 8–25 December 1941
+- [Slaget om Singapore](https://en.wikipedia.org/wiki/Battle_of_Singapore) – 8–15 February 1942
+- [Slaget om Bataan](https://en.wikipedia.org/wiki/Battle_of_Bataan) – 7 January – 9 April 1942
+- [Slaget om Corregidor](https://en.wikipedia.org/wiki/Battle_of_Corregidor) – 5–6 May 1942
+- [Slaget i Korallhavet](https://en.wikipedia.org/wiki/Battle_of_the_Coral_Sea) – 4–8 May 1942
+- [Slaget ved Midway](https://en.wikipedia.org/wiki/Battle_of_Midway) – 4–7 June 1942
+- [Kampen om Guadalcanal](https://en.wikipedia.org/wiki/Guadalcanal_campaign) – 7 August 1942–9 February 1943
+- [Slaget ved Savo](https://en.wikipedia.org/wiki/Battle_of_Savo_Island) – 8–9 August 1942
+- [Slaget om Tarawa](https://en.wikipedia.org/wiki/Battle_of_Tarawa) – 20–23 November 1943
+- [Slaget om Saipan](https://en.wikipedia.org/wiki/Battle_of_Saipan) – 15 June – 9 July 1944
+- [Slaget i Filippinerhavet](https://en.wikipedia.org/wiki/Battle_of_the_Philippine_Sea) – 19–20 June 1944
+- [Slaget om Peleliu](https://en.wikipedia.org/wiki/Battle_of_Peleliu) – 15 September – 27 November 1944
+- [Slaget i Leytebukta](https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf) – 23–26 October 1944
+- [Slaget om Iwo Jima](https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima) – 19 February – 26 March 1945
+- [Slaget om Okinawa](https://en.wikipedia.org/wiki/Battle_of_Okinawa) – 1 April – 22 June 1945
+- [Slaget ved Imphal](https://en.wikipedia.org/wiki/Battle_of_Imphal) – 8 March – 3 July 1944
+- [Slaget ved Kohima](https://en.wikipedia.org/wiki/Battle_of_Kohima) – 4 April – 22 June 1944
+- [Slaget om Wake](https://en.wikipedia.org/wiki/Battle_of_Wake_Island) – 8–23 December 1941
+- [Slaget i Bismarckhavet](https://en.wikipedia.org/wiki/Battle_of_the_Bismarck_Sea) – 2–4 March 1943
+
