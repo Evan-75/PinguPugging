@@ -50,6 +50,12 @@ Arbeid i den delte prosjektroten. Leveransen er først ferdig når temaet er int
 - Behold eksisterende dynamiske fagillustrasjoner, som periodetabellen. Pingu-bildet brukes da i temavelgeren.
 - Kontroller bildet i forhåndsvisningen. Hvis bildeverktøy mangler, rapporter dette tydelig og bruk en midlertidig illustrasjon bare når det er nødvendig. Ikke påstå at et nytt Pingu-bilde er generert.
 
+### Kontroll før levering av bilde
+
+- Kontroller at temabildet faktisk viser Pingu. Et symbol, en filmrull eller en annen illustrasjon alene oppfyller ikke kravet.
+- Kontroller at originalen finnes i `design/pingu/`, at den optimaliserte filen finnes i `public/themes/<tema-id>/`, og at temadefinisjonen peker til denne filen.
+- Hvis bildeverktøyet er utilgjengelig, meld uttrykkelig at Pingu-bildet mangler. Ikke merk temaet som komplett eller publiser en erstatning som endelig bilde uten brukerens godkjenning.
+
 ## Temadefinisjon
 
 - Angi stabil ID, norsk tittel, kort beskrivelse og bilde.
@@ -102,3 +108,5 @@ Appen velger normalt to fakta og én trivia ved avsløring. Kontroller derfor at
 ## Arbeidsmåte
 
 Ved et nytt tema, lag noen representative kort først når modellen er usikker. Ta med krevende eksempler med lange svar eller flere perioder. Kontroller at temaet passer eksisterende funksjoner før full produksjon. Når modellen er avklart, ferdigstill hele pakken og rapporter eventuelle avvik. Bruk tilbakemeldinger fra testing til å foreslå forbedringer i temaet, guiden eller appen på riktig sted.
+
+
