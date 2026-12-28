@@ -17,6 +17,7 @@ const themeCategories: Record<string, CategoryId> = {
   arkier: 'historie',
   presidenter: 'historie',
   statsministre: 'historie',
+  'norske-konger': 'historie',
   'norske-forfattere': 'kultur',
   'dystopiske-boker': 'kultur',
   'greske-bokstaver': 'kultur',
