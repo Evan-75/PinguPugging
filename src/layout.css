@@ -669,3 +669,23 @@ body {
   .home-heading { padding-top: 12px; }
   .theme-index { margin-top: 28px; }
 }
+.home-heading { padding: 8px 0 12px; border-bottom: 0; }
+.home-heading .home-logo { width: min(72%, 280px); }
+.theme-index { margin-top: 4px; }
+.home-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 12px 0;
+  border-top: 1px solid var(--rule-color);
+  color: var(--secondary-ink);
+  font: 400 .85rem/1.5 var(--body-font);
+}
+.home-footer > div { display: grid; }
+.home-footer small { font-size: .8rem; }
+.home-footer a { color: var(--secondary-ink); text-underline-offset: 3px; }
+.home-footer .share-button { flex: none; }
+.home-shell { display: flex; flex-direction: column; min-height: 100dvh; }
+.home-footer { margin-top: auto; }

@@ -28,12 +28,9 @@ function showThemePicker(): void {
   root.innerHTML = `
     <main class="shell home-shell">
       <header class="home-heading">
-        <button class="share-button" id="share-button" type="button">Del appen</button>
         <h1><img class="home-logo" src="./brand/hovedlogo.png" alt="PinguPugging"></h1>
-        <small>Utviklet av Bjørn Evan</small>
       </header>
-      <section class="theme-index" aria-labelledby="theme-index-title">
-        <h2 id="theme-index-title">Temaer</h2>
+      <section class="theme-index" aria-label="Temaer">
         <div class="theme-grid">
         ${themes.map((theme) => `
           <button class="theme-card" data-theme="${escapeHtml(theme.id)}" type="button">
@@ -43,6 +40,12 @@ function showThemePicker(): void {
           </button>`).join('')}
         </div>
       </section>
+      <footer class="home-footer">
+        <div><small>Utviklet av Bjørn Evan</small>
+          <a href="mailto:bjornevanpettersson@gmail.com?subject=Tilbakemelding%20og%20%C3%B8nske%20om%20tema">Tilbakemeldinger og ønske om tema</a>
+        </div>
+        <button class="share-button" id="share-button" type="button">Del appen</button>
+      </footer>
       <dialog class="share-dialog" id="share-dialog" aria-labelledby="share-title">
         <h2 id="share-title">Del PinguPugging</h2>
         <img class="share-qr" src="./share-qr.svg" alt="QR-kode til PinguPugging">
