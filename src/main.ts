@@ -228,7 +228,7 @@ function quizTextSize(card: ThemeCard | undefined, mode: QuizMode): string {
 function renderIllustration(theme: Theme, card: ThemeCard | undefined, revealed: boolean, mode: QuizMode): string {
   return theme.illustration?.kind === 'periodic-table'
     ? `<div class="answer-illustration ptable-grid" aria-label="Periodetabell">${renderPeriodicTable(card, revealed, mode, theme.illustration.hidePositionForAnswerFields)}</div>`
-    : `<div class="answer-illustration"><img src="${escapeHtml(theme.image)}" alt="Illustrasjon for ${escapeHtml(theme.title)}"></div>`;
+    : `<div class="answer-illustration"><img src="${escapeHtml(revealed && card?.values.kart ? card.values.kart : theme.image)}" alt="Illustrasjon for ${escapeHtml(theme.title)}"></div>`;
 }
 
 function renderFasit(card: ThemeCard, mode: QuizMode, theme: Theme): string {
