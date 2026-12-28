@@ -560,3 +560,64 @@ body {
   height: auto;
   object-fit: contain;
 }
+
+.home-heading {
+  margin-bottom: 0;
+  padding-bottom: 8px;
+  border-bottom: 0;
+}
+.home-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0 12px;
+  border-bottom: 1px solid var(--rule-color);
+}
+.home-toolbar small {
+  color: var(--secondary-ink);
+  font-size: .78rem;
+}
+.share-button, .share-actions button {
+  border: 1px solid var(--rule-color);
+  border-radius: 5px;
+  background: transparent;
+  padding: 8px 12px;
+  font: 600 .9rem/1.2 var(--body-font);
+  color: var(--text-color);
+}
+.share-button:hover, .share-actions button:hover { background: #eae5df; }
+.home-shell .theme-grid { margin-top: 10px; }
+.home-shell .theme-card {
+  grid-template-columns: 36px minmax(0, 1fr) 16px;
+  gap: 14px;
+  min-height: 52px;
+  padding: 10px 0;
+}
+.home-shell .theme-art {
+  width: 36px;
+  height: 30px;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  overflow: visible;
+}
+.home-shell .theme-art img { width: 100%; height: 100%; object-fit: contain; }
+.home-shell .card-arrow { display: block; color: var(--secondary-ink); font-size: 1rem; }
+.home-shell .theme-copy strong { font-size: clamp(1.15rem, 4vw, 1.45rem); }
+.share-dialog {
+  width: min(92vw, 360px);
+  padding: 22px;
+  border: 1px solid var(--rule-color);
+  border-radius: 8px;
+  background: var(--paper-background);
+  color: var(--text-color);
+  text-align: center;
+}
+.share-dialog::backdrop { background: #24211e66; }
+.share-dialog h2 { margin: 0 0 16px; font: 700 1.5rem var(--heading-font); }
+.share-qr { display: block; width: min(100%, 220px); margin: 0 auto 12px; }
+.share-dialog a { color: var(--secondary-ink); font-size: .85rem; overflow-wrap: anywhere; }
+.share-actions { display: flex; justify-content: center; gap: 8px; margin-top: 14px; }
+.share-dialog p { margin: 8px 0 0; font-size: .85rem; }
+.share-dialog p:empty { display: none; }

@@ -14,6 +14,7 @@ for (const theme of themes) {
 }
 const root = document.querySelector<HTMLDivElement>('#app')!;
 if (!root) throw new Error('App root is missing');
+const appUrl = 'https://evan-75.github.io/PinguPugging/';
 
 function escapeHtml(value: string): string {
   return value.replace(/[&<>"']/g, (character) => ({
@@ -26,7 +27,11 @@ function showThemePicker(): void {
   document.onclick = null;
   root.innerHTML = `
     <main class="shell home-shell">
-      <header class="home-heading"><h1><img class="home-logo" src="./brand/hovedlogo.png" alt="PinguPugging"></h1><small>v0.1.0 · Utviklet av Bjørn Evan</small></header>
+      <header class="home-heading"><h1><img class="home-logo" src="./brand/hovedlogo.png" alt="PinguPugging"></h1></header>
+      <div class="home-toolbar">
+        <small>v${escapeHtml(import.meta.env.VITE_APP_VERSION)} · Utviklet av Bjørn Evan</small>
+        <button class="share-button" id="share-button" type="button">Del appen</button>
+      </div>
       <section class="theme-grid" aria-label="Temaer">
         ${themes.map((theme) => `
           <button class="theme-card" data-theme="${escapeHtml(theme.id)}" type="button">
@@ -35,9 +40,29 @@ function showThemePicker(): void {
             <span class="card-arrow" aria-hidden="true">→</span>
           </button>`).join('')}
       </section>
+      <dialog class="share-dialog" id="share-dialog" aria-labelledby="share-title">
+        <h2 id="share-title">Del PinguPugging</h2>
+        <img class="share-qr" src="./share-qr.svg" alt="QR-kode til PinguPugging">
+        <a href="${appUrl}">${appUrl}</a>
+        <div class="share-actions"><button id="copy-link" type="button">Kopier lenke</button><button id="close-share" type="button">Lukk</button></div>
+        <p id="share-status" role="status"></p>
+      </dialog>
     </main>`;
   root.querySelectorAll<HTMLButtonElement>('[data-theme]').forEach((button) => {
     button.addEventListener('click', () => startQuiz(themes.find((theme) => theme.id === button.dataset.theme)!));
+  });
+  const shareDialog = root.querySelector<HTMLDialogElement>('#share-dialog')!;
+  root.querySelector('#share-button')?.addEventListener('click', () => shareDialog.showModal());
+  root.querySelector('#close-share')?.addEventListener('click', () => shareDialog.close());
+  shareDialog.addEventListener('click', (event) => { if (event.target === shareDialog) shareDialog.close(); });
+  root.querySelector('#copy-link')?.addEventListener('click', async () => {
+    const status = root.querySelector('#share-status')!;
+    try {
+      await navigator.clipboard.writeText(appUrl);
+      status.textContent = 'Lenken er kopiert.';
+    } catch {
+      status.textContent = 'Du kan kopiere adressen som vises over.';
+    }
   });
 }
 

@@ -5,6 +5,9 @@ import { createHash } from 'node:crypto';
 
 export default defineConfig({
   base: './',
+  define: {
+    'import.meta.env.VITE_APP_VERSION': JSON.stringify(JSON.parse(readFileSync(resolve('package.json'), 'utf8')).version)
+  },
   plugins: [{
     name: 'offline-files',
     apply: 'build',

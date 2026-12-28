@@ -22,5 +22,6 @@ html = html.replace(/<script type="module"[^>]*src="([^"]+)"[^>]*><\/script>/g, 
 html = html.replace(/<link rel="stylesheet"[^>]*href="([^"]+)"[^>]*>/g, (_, path) =>
   '<style>' + readFileSync(resolve(dist, path), 'utf8') + '</style>');
 html = html.replace(/<link rel="manifest"[^>]*>/g, '');
+html = html.replaceAll('./share-qr.svg', 'data:image/svg+xml;base64,' + readFileSync(resolve(dist, 'share-qr.svg')).toString('base64'));
 writeFileSync('PinguPugging-preview.html', html);
 console.log('Skrev PinguPugging-preview.html');
