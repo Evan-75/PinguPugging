@@ -15,6 +15,7 @@ const themeCategories: Record<string, CategoryId> = {
   elver: 'geografi',
   'karibiske-oyer': 'geografi',
   krigsslag: 'historie',
+  vikingtid: 'historie',
   arkier: 'historie',
   presidenter: 'historie',
   statsministre: 'historie',
