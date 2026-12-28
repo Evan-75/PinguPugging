@@ -58,6 +58,8 @@ Arbeid i den delte prosjektroten. Leveransen er først ferdig når temaet er int
 
 ## Temadefinisjon
 
+- Legg nye tema-ID-er i riktig fagområde i `src/theme-categories.ts` ved integrering. Nye temaer uten tildelt fagområde vises under «Andre temaer».
+
 - Angi stabil ID, norsk tittel, kort beskrivelse og bilde.
 - Definer én standard quizretning og bare meningsfulle alternativer. `promptFields` og `answerFields` skal vise til eksisterende felt i kortets `values`.
 - Velg filtre som hjelper brukeren å avgrense stoffet. Filterverdier må samsvare med kortdata. Hvis et felt har flere verdier, undersøk om appens filter støtter dette før du lover funksjonen.

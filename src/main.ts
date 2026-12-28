@@ -1,10 +1,12 @@
 import './styles.css';
 import './layout.css';
+import './home-categories.css';
 import { periodicTheme } from './themes/periodic/theme';
 import type { QuizMode, Theme, ThemeCard } from './types';
 import { QuizSession } from './quiz-session';
 import type { Rating } from './quiz-session';
 import { validateTheme } from './theme-validation';
+import { groupThemes } from './theme-categories';
 
 const themeModules = import.meta.glob<{ default: Theme }>('./themes/*/theme.ts', { eager: true });
 const themes: Theme[] = Object.values(themeModules).map((module) => module.default);
@@ -31,13 +33,17 @@ function showThemePicker(): void {
         <h1><img class="home-logo" src="./brand/hovedlogo.png" alt="PinguPugging"></h1>
       </header>
       <section class="theme-index" aria-label="Temaer">
-        <div class="theme-grid">
-        ${themes.map((theme) => `
-          <button class="theme-card" data-theme="${escapeHtml(theme.id)}" type="button">
-            <span class="theme-art"><img src="${escapeHtml(theme.image)}" alt=""></span>
-            <span class="theme-copy"><strong>${escapeHtml(theme.title)}</strong></span>
-            <span class="card-arrow" aria-hidden="true">→</span>
-          </button>`).join('')}
+        <div class="category-grid">
+        ${groupThemes(themes).map(category => `
+          <section class="category-card" aria-labelledby="category-${category.id}">
+            <h2 id="category-${category.id}"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${category.iconPath}</svg>${category.label}</h2>
+            <div class="category-topics">
+              ${category.themes.map(theme => `
+                <button class="category-topic" data-theme="${escapeHtml(theme.id)}" type="button">
+                  <span>${escapeHtml(theme.title)}</span><span aria-hidden="true">›</span>
+                </button>`).join('')}
+            </div>
+          </section>`).join('')}
         </div>
       </section>
       <footer class="home-footer">
